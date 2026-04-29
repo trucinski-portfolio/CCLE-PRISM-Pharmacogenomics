@@ -2,3 +2,13 @@
 data/
 reports/
 CLAUDE.md
+
+# R artifacts - anywhere in repo
+**/.RData
+**/.Rhistory
+**/.Rproj.user/
+*.RData
+*.rda
+
+# Mac
+.DS_Store

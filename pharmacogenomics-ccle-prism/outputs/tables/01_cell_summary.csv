@@ -1,0 +1,10 @@
+OncotreeLineage,OncotreePrimaryDisease,n,Lineage_Label
+Bowel,Colorectal Adenocarcinoma,27,Colorectal
+Breast,Breast Ductal Carcinoma In Situ,1,Breast
+Breast,Invasive Breast Carcinoma,21,Breast
+Lung,Lung Neuroendocrine Tumor,6,Lung
+Lung,Non-Small Cell Lung Cancer,84,Lung
+Lung,SMARCA4-deficient undifferentiated tumor,2,Lung
+Pancreas,Adenosquamous Carcinoma of the Pancreas,2,Pancreas
+Pancreas,Pancreatic Adenocarcinoma,30,Pancreas
+Pancreas,Pancreatic Neuroendocrine Tumor,1,Pancreas
